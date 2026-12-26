@@ -3,6 +3,7 @@
 [![Version](https://img.shields.io/badge/version-1.0-003040.svg)](manual/DAPS_Model_and_Two_Tier_AI_Scaffolding_v1.0.pdf)
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC_BY--NC_4.0-1070A0.svg)](LICENSE)
 [![Open Educational Resource](https://img.shields.io/badge/OER-Higher_Ed_Instructional_Design-B07B23.svg)](#open-use-adaptation--feedback)
+[![DOI](https://zenodo.org/badge/github/1513039638.svg)](https://doi.org/10.5281/zenodo.25670338)
 
 **A Modular, Open-Access Reference Manual & Implementation Toolkit for Instructional Designers and Higher Education Faculty**
 
