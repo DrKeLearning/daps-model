@@ -1,3 +1,11 @@
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner_GitHub_DAPS-Model_dark1.jpg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner_GitHub_DAPS-Model_light1.jpg">
+    <img alt="OQRA Logo" src="images/oqra-logo-light.png" width="100%">
+  </picture>
+</p>
+
 # The Dual-Axis Progressive Sequence (DAPS) Model & Two-Tier AI Scaffolding Layer
 
 [![Version](https://img.shields.io/badge/version-1.0-003040.svg)](manual/DAPS_Model_and_Two_Tier_AI_Scaffolding_v1.0.pdf)
