@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner_GitHub_DAPS-Model_dark1.jpg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner_GitHub_DAPS-Model_light1.jpg">
-    <img alt="OQRA Logo" src="images/oqra-logo-light.png" width="100%">
+    <img alt="The DAPS Model: Dual-Axis Progressive Sequence & Two-Tier AI Scaffolding" src="assets/banner_GitHub_DAPS-Model_light1.jpg" width="100%">
   </picture>
 </p>
 
@@ -23,7 +23,7 @@
 
 Online and hybrid courses routinely face two structural bottlenecks: **disconnected weekly assignments** that never build toward major deliverables, and **mid-semester "cold starts"** where capstone projects launch too late for meaningful iteration. Layering generative AI onto a fragmented course structure pushes instructors toward either unenforceable bans or unstructured permissions that reward passive copy-pasting.
 
-This repository hosts the complete **v1.0 Reference Manual**, standalone figures, copy-paste LMS templates, and pre-launch QA checklists for a modular architecture that **separates how a course is structured from how AI is used**:
+This repository hosts the finalized **17-page v1.0 Reference Manual**, standalone diagrams, copy-paste LMS templates, pre-launch QA checklists, and a **semi-automated DAPS + OQRA v3 assignment design workflow** for a modular architecture that **separates how a course is structured from how AI is used**:
 
 1. **Layer 1 — The Dual-Axis Progressive Sequence (DAPS) Model *(Tool-Agnostic Structural Core)*:** Pairs within-module **Frame → Apply → Integrate (FAI)** sequencing along the horizontal axis with **Cross-Module Milestone Accumulation** along the vertical axis—including a deliberate **Late-Semester Phase Pivot** (`Apply → Integrate → Peer Critique`) for prototyping and capstone showcases.
 2. **Layer 2 — The Two-Tier AI Scaffolding Layer *(Pedagogical Overlay)*:** Maps **Raw**, **Assistive**, and **Augmented Mastery** tiers onto DAPS assignments, pairing required **Tier 1 Core Embedded AI Workflows** (*Proficient*, 80–90%) with optional **Tier 2 Linked Mastery Pathways** (*Exemplary*, 95–100%) anchored by mandatory human-in-the-loop verification.
@@ -34,11 +34,11 @@ This repository hosts the complete **v1.0 Reference Manual**, standalone figures
 
 | Resource | Path | Purpose |
 | :--- | :--- | :--- |
-| **Complete Reference Manual (PDF, 15 pp.)** | [`manual/DAPS_Model_and_Two_Tier_AI_Scaffolding_v1.0.pdf`](manual/DAPS_Model_and_Two_Tier_AI_Scaffolding_v1.0.pdf) | Full theoretical framework, 6-step conversion blueprint, FIN 6515 case study, and companion toolkits |
+| **Complete Reference Manual (PDF, 17 pp.)** | [`manual/DAPS_Model_and_Two_Tier_AI_Scaffolding_v1.0.pdf`](manual/DAPS_Model_and_Two_Tier_AI_Scaffolding_v1.0.pdf) | Full 10-section framework, 6-step conversion blueprint, FIN 6515 case study, DAPS–OQRA v3 workflow, and adaptation toolkits |
 | **Universal LMS Assignment Template** | [`templates/universal-assignment-template.md`](templates/universal-assignment-template.md) | Discipline-agnostic Canvas/LMS assignment skeleton with Tier 1 & Tier 2 AI callouts |
 | **3-Tier Mastery Rubric & Governance** | [`templates/3-tier-mastery-rubric.md`](templates/3-tier-mastery-rubric.md) | 100-point analytic rubric, point-scaling guide, verification notes, and anti-siloing rules |
 | **Pre-Launch QA Checklist** | [`checklists/pre-launch-qa-checklist.md`](checklists/pre-launch-qa-checklist.md) | Interactive conversion & Quality Matters / USF Green & Gold compliance checklist |
-| **Standalone Diagrams (300 DPI PNG)** | [`assets/`](assets/) | Slide- and manuscript-ready exports of Figure 1 (DAPS Model) and Figure 2 (Two-Tier AI Layer) |
+| **Standalone Diagrams (300 DPI PNG)** | [`assets/`](assets/) | Slide- and manuscript-ready exports of Figure 1 (DAPS Model), Figure 2 (Two-Tier AI Layer), and light/dark banners |
 
 ---
 
@@ -66,6 +66,41 @@ This repository hosts the complete **v1.0 Reference Manual**, standalone figures
 
 ---
 
+## AI-Assisted DAPS Assignment Design Workflow (DAPS + OQRA v3)
+
+New in the finalized manual (**Section 9, pp. 15–17**), you can move from a blank page—or an existing 16-week Canvas shell—to a complete, content-grounded DAPS assignment blueprint in minutes by pairing this manual with [**OQRA v3 (Online Quality Review Assistant)**](https://github.com/DrKeLearning/online-quality-review-assistant):
+
+1. **Step 1 — One-Click Canvas Course Content Extraction:** Run the `Run_OQRA_Extractor.bat` Canvas REST API script in OQRA v3 to export your live course structure, modules, pages, and syllabus into clean, AI-ready Markdown (`.md`) files in under a minute.
+2. **Step 2 — Feed Course Content & DAPS Framework to OQRA:** Upload both your extracted Canvas course `.md` file(s) and [`DAPS_Model_and_Two_Tier_AI_Scaffolding_v1.0.pdf`](manual/DAPS_Model_and_Two_Tier_AI_Scaffolding_v1.0.pdf) together into OQRA.
+3. **Step 3 — Generate a DAPS-Aligned Assignment Blueprint:** Use the ready-to-copy prompts below to generate a course-specific blueprint and expand any module into student-facing Canvas pages and 3-tier rubrics while keeping the instructor firmly in the driver's seat.
+
+<details>
+<summary><strong>Click to Copy: Ready-to-Use DAPS–OQRA Blueprint & Module Expansion Prompts (Section 9.1)</strong></summary>
+
+#### Prompt 1 — Full-Course DAPS Assignment Blueprint
+
+```text
+Act as an instructional designer applying the attached DAPS Model & Two-Tier AI Scaffolding Manual to the attached Canvas course Markdown file(s).
+
+First, analyze all uploaded course content—including syllabus details, module topics, readings, and learning objectives—to ground every recommendation strictly in this course. Then, generate a complete DAPS Assignment Blueprint containing:
+1. Cross-Module Milestone Spine (Vertical Axis): Map a cumulative project sequence across all course modules, including the late-semester phase pivot and final showcase.
+2. Within-Module FAI Loop (Horizontal Axis): For each module, propose a sequenced Frame (discussion), Apply (hands-on lab or activity), and Integrate (project milestone) task explicitly aligned to that module's extracted content and objectives.
+3. Two-Tier AI Scaffolding: Specify where students should demonstrate Raw, Assistive, or Augmented Mastery, and indicate where to link core Student AI Guide (SAIG) workflows.
+4. Draft Assessment Criteria: Provide a concise 3-tier rubric outline aligned to the module objectives and visible-learning evidence.
+
+Present the blueprint in a structured module-by-module table, flag any content-to-objective alignment gaps you detect, and finish by asking which module I want to expand into a Canvas-ready assignment page and full 3-tier rubric first.
+```
+
+#### Prompt 2 — Expand a Specific Module into Canvas-Ready Pages
+
+```text
+Expand Module 1 from the blueprint above into complete, student-facing Canvas assignment pages for the Frame, Apply, and Integrate tasks, each with step-by-step instructions, explicit AI-use boundaries, and a 3-tier rubric.
+```
+
+</details>
+
+---
+
 ## Worked Institutional Applications
 
 * **FIN 6515: Quantitative Investments *(Graduate Online Redesign, USF)*** — Full 8-module DAPS transformation matrix and Modules 1–3 horizontal micro-sequence (`Discussion` → `Finance Lab` → `Project Milestone`) culminating in a constrained 20-stock portfolio optimization pitch, with Module 9 preserved as a Raw Mastery exam. *(See Section 8 of the PDF manual.)*
@@ -75,7 +110,7 @@ This repository hosts the complete **v1.0 Reference Manual**, standalone figures
 
 ## Companion Open-Access EdTech Ecosystem
 
-This manual integrates with a broader suite of open-access instructional design and AI pedagogy resources developed by Dr. Koichi Sato:
+This manual integrates with a broader suite of open-access instructional design and AI pedagogy resources developed by Dr. Koichi Sato *(see Section 10 of the PDF manual)*:
 
 | Tool / Resource | Description | Link |
 | :--- | :--- | :--- |
@@ -93,7 +128,7 @@ If you use or adapt the DAPS Model, Two-Tier AI Scaffolding Layer, or templates 
 
 ### APA 7th Edition
 
-> Sato, K. (2026). *The Dual-Axis Progressive Sequence (DAPS) Model: Combining Within-Module Frame–Apply–Integrate (FAI) Sequencing, Cross-Module Milestone Accumulation, and a Two-Tier AI Scaffolding Layer for AI-Infused Course Design* (Version 1.0). Innovative Education, University of South Florida. [Insert DOI / Repository URL]
+> Sato, K. (2026). *The Dual-Axis Progressive Sequence (DAPS) Model: Combining Within-Module Frame–Apply–Integrate (FAI) Sequencing, Cross-Module Milestone Accumulation, and a Two-Tier AI Scaffolding Layer for AI-Infused Course Design* (Version 1.0). Innovative Education, University of South Florida. https://doi.org/10.5281/zenodo.25670338
 
 ### BibTeX
 
@@ -105,7 +140,8 @@ If you use or adapt the DAPS Model, Two-Tier AI Scaffolding Layer, or templates 
   month        = dec,
   version      = {1.0},
   organization = {Innovative Education, University of South Florida},
-  url          = {[https://github.com/DrKeLearning/daps-model](https://github.com/DrKeLearning/daps-model)}
+  doi          = {10.5281/zenodo.25670338},
+  url          = {https://github.com/DrKeLearning/daps-model}
 }
 ```
 
