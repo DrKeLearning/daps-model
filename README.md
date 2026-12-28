@@ -68,6 +68,10 @@ This repository hosts the finalized **17-page v1.0 Reference Manual**, standalon
 
 ## AI-Assisted DAPS Assignment Design Workflow (DAPS + OQRA v3)
 
+### Figure 3 — Three Step DAPS-OQRA Workflow
+
+![Figure 1: Dual-Axis Progressive Sequence (DAPS) Model](assets/fig3-three-step-daps-oqra-workflow.png)
+
 New in the finalized manual (**Section 9, pp. 15–17**), you can move from a blank page—or an existing 16-week Canvas shell—to a complete, content-grounded DAPS assignment blueprint in minutes by pairing this manual with [**OQRA v3 (Online Quality Review Assistant)**](https://github.com/DrKeLearning/online-quality-review-assistant):
 
 1. **Step 1 — One-Click Canvas Course Content Extraction:** Run the `Run_OQRA_Extractor.bat` Canvas REST API script in OQRA v3 to export your live course structure, modules, pages, and syllabus into clean, AI-ready Markdown (`.md`) files in under a minute.
